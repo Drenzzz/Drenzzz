@@ -35,7 +35,30 @@ I'm **Drenzzz**, a software engineering student at Politeknik Negeri Padang, bui
 ### Stack
 
 <p align="center">
-  <img src="./assets/readme/stack-badges.svg" width="880" alt="Languages: JavaScript, TypeScript, Go. Frontend: React, Next.js, Astro. Backend: Hono, Fiber. Desktop: Wails. Databases: PostgreSQL, Redis. Tools: Git, GitHub, Docker, Linux, Node.js, Bun, Visual Studio Code, Zed. Systems: Windows 11, CachyOS. Infrastructure: Vercel, Railway, Cloudflare." />
+  <img src="https://shieldcn.dev/badge/-JavaScript-F7DF1E.svg?variant=branded&size=sm&font=geist&logo=javascript" alt="JavaScript" />
+  <img src="https://shieldcn.dev/badge/-TypeScript-3178C6.svg?variant=branded&size=sm&font=geist&logo=typescript" alt="TypeScript" />
+  <img src="https://shieldcn.dev/badge/-Go-00ADD8.svg?variant=branded&size=sm&font=geist&logo=go" alt="Go" />
+  <img src="https://shieldcn.dev/badge/-React-61DAFB.svg?variant=branded&size=sm&font=geist&logo=react" alt="React" />
+  <img src="https://shieldcn.dev/badge/-Next.js-000000.svg?variant=branded&size=sm&font=geist&logo=nextdotjs" alt="Next.js" />
+  <img src="https://shieldcn.dev/badge/-Astro-BC52EE.svg?variant=branded&size=sm&font=geist&logo=astro" alt="Astro" />
+  <img src="https://shieldcn.dev/badge/-Hono-E36002.svg?variant=branded&size=sm&font=geist&logo=hono" alt="Hono" />
+  <img src="https://shieldcn.dev/badge/-Fiber-00ACD7.svg?variant=branded&size=sm&font=geist&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CCjxzdmcgdmlld0JveD0iMCAwIDgwMCAzMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPGcgZmlsbD0iI2ZmZmZmZiI%2BPHBhdGggZD0ibTIzOS4yNSA2OS41OGgxMTcuODRsLTUuNzQgMzMuODloLTc2LjExbC01LjczIDM1LjRoNjguNjFsLTUuNzMgMzRoLTY4LjYxbC0xMS40NyA2OS4zN2gtNDEuNzJ6Ii8%2BPHBhdGggZD0ibTM1OSAxMTIuNzRoNDEuMjJsLTIxLjU0IDEyOS40N2gtNDEuMjJ6bTUtMzQuODljMS43LTEwLjg1IDEyLjQxLTE5LjY0IDI0LTE5LjY0czE5Ljg1IDguNzkgMTguNDEgMTkuNjQtMTIuMjIgMTkuNzItMjMuODUgMTkuNzItMjAuMTQtOC45NC0xOC41Ni0xOS43MnoiLz48cGF0aCBkPSJtNDIxLjYxIDY5LjU4aDQxLjIxbC0xMC43IDY1LjMzaC44OGM2Ljc0LTExLjg5IDIwLjE1LTIzLjg1IDQwLjYzLTIzLjg1IDI3LjA2IDAgNDggMjAuODIgNDAuMzcgNjYuNS03LjI1IDQ0LjA4LTM0LjIyIDY2LjUtNjIuODggNjYuNS0xOS41NSAwLTI5LjMzLTEwLjg3LTMyLjM2LTIyLjg0aC0xLjYxbC0zLjM3IDIxaC00MC43OHptNDAuNzEgMTQyLjQyYzE1LjE3IDAgMjYtMTMuNTcgMjkuMzMtMzQuNDdzLTIuNy0zNC4yMy0xOC0zNC4yM2MtMTUuMDkgMC0yNi4xMyAxMy4wNy0yOS41IDM0LjIzLTMuNDEgMjAuOTMgMy4wOCAzNC40NyAxOC4xNyAzNC40N3oiLz48cGF0aCBkPSJtNTM4Ljc5IDE3OGM2LjY1LTQwLjEyIDM2LjMyLTY2LjkyIDc1LjM1LTY2LjkyIDM2Ljc1IDAgNTguNjcgMjMuNTEgNTEuNTkgNjYuMDhsLTEuNjEgMTAuMjhoLTg2LjIybC0uMjYgMS41MmMtMi42MSAxNi40NCA1LjE0IDI2IDIxLjI0IDI2IDEwLjcxIDAgMjAtNC41NSAyNC43LTEzLjIzbDM3LjU5IDEuMDljLTkuMTggMjUuNDYtMzMuODggNDEuODktNjggNDEuODktNDAuNjUtLjA2LTYxLjM4LTI1LjM0LTU0LjM4LTY2Ljcxem05MC44Ni0xNC41YzIuMTEtMTMuMjMtNS44Mi0yMi42Ny0xOS4zLTIyLjY3LTEzLjMyIDAtMjUuMTIgOS44Ni0yOC4wNyAyMi42N3oiLz48cGF0aCBkPSJtNjg1LjggMTEyLjc0aDQwbC00IDIzLjZoMS4zNWM3LjY3LTE3LjExIDIwLjM5LTI1LjM0IDM0LjU1LTI1LjM0YTQ5IDQ5IDAgMCAxIDExLjMgMS40bC02LjA3IDM1LjkxYy0zLjc5LTEuNDMtMTAuNzktMi4xOS0xNS45My0yLjE5LTE0LjU4IDAtMjcuMjMgMTAuMzctMjkuOTIgMjUuNzlsLTExLjY0IDcwLjNoLTQxLjIxeiIvPjwvZz48cGF0aCBkPSJtMjEzLjc3IDExNS40MWgtMTM0LjUxbC0xMC43NiAxNS4yNyAxNDIuNzgtLjA4eiIgZmlsbD0iIzAwYWNkNyIvPjxwYXRoIGQ9Im0yMDkuMDIgMTQ3LjA2aC0xNzQuMDdsLTExLjA3IDE1LjIxIDE4Mi42NS0uMTN6IiBmaWxsPSIjMDBhY2Q3Ii8%2BPHBhdGggZD0ibTIwNC4yNyAxNzguN2gtNzQuMzdsLTEwIDE1LjI3IDgxLjg4LS4wNnoiIGZpbGw9IiMwMGFjZDciLz48L3N2Zz4K" alt="Fiber" />
+  <img src="https://shieldcn.dev/badge/-Wails-DF0000.svg?variant=branded&size=sm&font=geist&logo=wails" alt="Wails" />
+  <img src="https://shieldcn.dev/badge/-PostgreSQL-4169E1.svg?variant=branded&size=sm&font=geist&logo=postgresql" alt="PostgreSQL" />
+  <img src="https://shieldcn.dev/badge/-Redis-FF4438.svg?variant=branded&size=sm&font=geist&logo=redis" alt="Redis" />
+  <img src="https://shieldcn.dev/badge/-Git-F05032.svg?variant=branded&size=sm&font=geist&logo=git" alt="Git" />
+  <img src="https://shieldcn.dev/badge/-GitHub-181717.svg?variant=branded&size=sm&font=geist&logo=github" alt="GitHub" />
+  <img src="https://shieldcn.dev/badge/-Docker-2496ED.svg?variant=branded&size=sm&font=geist&logo=docker" alt="Docker" />
+  <img src="https://shieldcn.dev/badge/-Linux-FCC624.svg?variant=branded&size=sm&font=geist&logo=linux" alt="Linux" />
+  <img src="https://shieldcn.dev/badge/-Node.js-5FA04E.svg?variant=branded&size=sm&font=geist&logo=nodedotjs" alt="Node.js" />
+  <img src="https://shieldcn.dev/badge/-Bun-FBF0DF.svg?variant=branded&size=sm&font=geist&logo=bun" alt="Bun" />
+  <img src="https://shieldcn.dev/badge/-Windows_11-0078D4.svg?variant=branded&size=sm&font=geist&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Im0zLjAwMSA1LjQ3OWw3LjM3Ny0xLjAxNnY3LjEyN0gzem0wIDEzLjA0Mmw3LjM3NyAxLjAxN3YtNy4wNEgzem04LjE4OCAxLjEyNUwyMS4wMDEgMjF2LTguNTAyaC05LjgxMnptMC0xNS4yOTJ2Ny4yMzZoOS44MTJWM3oiLz48L3N2Zz4%3D" alt="Windows 11" />
+  <img src="https://shieldcn.dev/badge/-CachyOS-0A7A5C.svg?variant=branded&size=sm&font=geist&logo=cachyos" alt="CachyOS" />
+  <img src="https://shieldcn.dev/badge/-Visual_Studio_Code-007ACC.svg?variant=branded&size=sm&font=geist&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxZW0iIGhlaWdodD0iMWVtIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0xNyAxNi40N1Y3LjM5bC02IDQuNTRNMi4yMiA5LjE5YS44Ni44NiAwIDAgMS0uMDItMS4xNWwxLjItMS4xMWMuMi0uMTguNjktLjI2IDEuMDUgMGwzLjQyIDIuNjFsNy45My03LjI1Yy4zMi0uMzIuODctLjQ1IDEuNS0uMTJsNCAxLjkxYy4zNi4yMS43LjU0LjcgMS4xNXYxMy41YzAgLjQtLjI5LjgzLS42IDFsLTQuNCAyLjFjLS4zMi4xMy0uOTIuMDEtMS4xMy0uMmwtOC4wMi03LjNsLTMuNCAyLjZjLS4zOC4yNi0uODUuMTktMS4wNSAwbC0xLjItMS4xYy0uMzItLjMzLS4yOC0uODcuMDUtMS4ybDMtMi43Ii8%2BPC9zdmc%2B" alt="Visual Studio Code" />
+  <img src="https://shieldcn.dev/badge/-Zed-0B0D0E.svg?variant=branded&size=sm&font=geist&logo=zedindustries" alt="Zed" />
+  <img src="https://shieldcn.dev/badge/-Vercel-000000.svg?variant=branded&size=sm&font=geist&logo=vercel" alt="Vercel" />
+  <img src="https://shieldcn.dev/badge/-Railway-0B0D0E.svg?variant=branded&size=sm&font=geist&logo=railway" alt="Railway" />
+  <img src="https://shieldcn.dev/badge/-Cloudflare-F38020.svg?variant=branded&size=sm&font=geist&logo=cloudflare" alt="Cloudflare" />
 </p>
 
 ---

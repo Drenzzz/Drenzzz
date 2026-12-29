@@ -112,6 +112,12 @@ I'm **Drenzzz**, a software engineering student at Politeknik Negeri Padang, bui
 
 ---
 
+<!--
 <p align="center">
   <img src="./assets/readme/footer.svg" width="100%" alt="Thanks for stopping by — built in Padang, Jembatan Sitinurbaya" />
+</p>
+-->
+
+<p align="center">
+  <img src="./assets/readme/footer-waves.svg" width="100%" alt="Animated waves footer — thanks for stopping by, Padang, ID" />
 </p>

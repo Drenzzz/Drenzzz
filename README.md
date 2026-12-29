@@ -1,10 +1,5 @@
 <p align="center">
-  <!--<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/hero-light.svg" />
-    <img src="./assets/readme/hero.svg" width="640" alt="Shell prompt drenzzz@Rozelith running whoami, output: Drenzzz, Fullstack and Systems Developer, building practical desktop tools, APIs, and web products that stay fast and honest." />
-  </picture>-->
-  <a href="https://git-wrapped.com/2026/Drenzzz"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Drenzzz&theme=0" alt="@Drenzzz's GitHub Wrapped 2026" width="600" /></a>
+  <a href="https://klipy.com/gifs/denia-heart"><img src="https://static2.klipy.com/ii/9294a2e836d178ddc22430dd7765727e/2e/e2/oQiom0AjLv45.gif" width="600" alt="Denia from Wuthering Waves making a heart shape with her hands" /></a>
 </p>
 
 <p align="center">
@@ -20,9 +15,7 @@
 
 <br/>
 
-<p align="center">
-  <a href="https://klipy.com/gifs/denia-heart"><img src="https://static2.klipy.com/ii/9294a2e836d178ddc22430dd7765727e/2e/e2/oQiom0AjLv45.gif" width="600" alt="Denia from Wuthering Waves making a heart shape with her hands" /></a>
-</p>
+
 
 ---
 
@@ -79,13 +72,20 @@ I'm **Drenzzz**, a software engineering student at Politeknik Negeri Padang, bui
 
 <!-- Copy-paste in your Readme.md file -->
 
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=116653610" target="_blank" style="display: block" align="center">
+<!--<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=116653610" target="_blank" style="display: block" align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=116653610&image_size=auto&color_scheme=dark" width="771" height="auto">
     <img alt="Dashboard stats of @Drenzzz" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=116653610&image_size=auto&color_scheme=light" width="771" height="auto">
   </picture>
-</a>
-
+</a>-->
+<p align="center">
+  <!--<picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/readme/hero-light.svg" />
+    <img src="./assets/readme/hero.svg" width="640" alt="Shell prompt drenzzz@Rozelith running whoami, output: Drenzzz, Fullstack and Systems Developer, building practical desktop tools, APIs, and web products that stay fast and honest." />
+  </picture>-->
+  <a href="https://git-wrapped.com/2026/Drenzzz"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Drenzzz&theme=0" alt="@Drenzzz's GitHub Wrapped 2026" width="600" /></a>
+</p>
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
 
 <br/>

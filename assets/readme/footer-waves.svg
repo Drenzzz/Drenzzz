@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-labelledby="title desc">
+  <title id="title">Thanks for stopping by</title>
+  <desc id="desc">Animated blue and purple waves rising as a footer. Terminal line: echo thanks for stopping by.</desc>
+  <defs>
+    <linearGradient id="back" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#7aa2f7" stop-opacity="0.02"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7aa2f7" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#3d59a1" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="front" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.42"/>
+      <stop offset="60%" stop-color="#7aa2f7" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#1a1b26" stop-opacity="0.05"/>
+    </linearGradient>
+    <style>
+      .wave { animation: drift linear infinite; will-change: transform; }
+      .w1 { animation-duration: 22s; }
+      .w2 { animation-duration: 15s; }
+      .w3 { animation-duration: 10s; animation-direction: reverse; }
+      @keyframes drift {
+        from { transform: translateX(0); }
+        to { transform: translateX(-1200px); }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .wave { animation: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="1200" height="170" fill="#1a1b26"/>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="17" text-anchor="middle">
+    <text x="600" y="48" fill="#7aa2f7"><tspan fill="#9ece6a">&gt;</tspan> echo <tspan fill="#c0caf5">"thanks for stopping by"</tspan><tspan fill="#7aa2f7"> ·</tspan> <tspan fill="#a9b1d6">Padang, ID</tspan></text>
+  </g>
+
+  <g class="wave w1">
+    <path d="M0,112 C150,86 350,86 600,112 C850,138 1050,138 1200,112 C1350,86 1550,86 1800,112 C2050,138 2250,138 2400,112 L2400,170 L0,170 Z" fill="url(#back)"/>
+  </g>
+  <g class="wave w2">
+    <path d="M0,126 C150,102 350,102 600,126 C850,150 1050,150 1200,126 C1350,102 1550,102 1800,126 C2050,150 2250,150 2400,126 L2400,170 L0,170 Z" fill="url(#mid)"/>
+  </g>
+  <g class="wave w3">
+    <path d="M0,140 C150,122 350,122 600,140 C850,158 1050,158 1200,140 C1350,122 1550,122 1800,140 C2050,158 2250,158 2400,140 L2400,170 L0,170 Z" fill="url(#front)"/>
+  </g>
+</svg>

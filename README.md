@@ -1,10 +1,11 @@
-<div align="left">
-  <picture>
+<p align="center">
+  <!--<picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/readme/hero.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/readme/hero-light.svg" />
     <img src="./assets/readme/hero.svg" width="640" alt="Shell prompt drenzzz@Rozelith running whoami, output: Drenzzz, Fullstack and Systems Developer, building practical desktop tools, APIs, and web products that stay fast and honest." />
-  </picture>
-</div>
+  </picture>-->
+  <a href="https://git-wrapped.com/2026/Drenzzz"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Drenzzz&theme=0" alt="@Drenzzz's GitHub Wrapped 2026" width="600" /></a>
+</p>
 
 <p align="center">
   <a href="https://drenzzz.dev"><img src="https://shieldcn.dev/badge/website-drenzzz.dev-7aa2f7.svg?size=sm&font=geist&logo=globe" alt="Website" /></a>
@@ -15,6 +16,12 @@
   <a href="https://www.instagram.com/realDrenzzz"><img src="https://shieldcn.dev/badge/instagram-realDrenzzz-e4405f.svg?size=sm&font=geist&logo=instagram" alt="Instagram" /></a>
   <a href="https://x.com/realDrenzzz"><img src="https://shieldcn.dev/badge/x-realDrenzzz-000000.svg?size=sm&font=geist&logo=x" alt="X" /></a>
   <a href="https://discord.com/users/570144129397555200"><img src="https://shieldcn.dev/badge/discord-realDrenzzz-5865f2.svg?size=sm&font=geist&logo=discord" alt="Discord" /></a>
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://klipy.com/gifs/denia-heart"><img src="https://static2.klipy.com/ii/9294a2e836d178ddc22430dd7765727e/2e/e2/oQiom0AjLv45.gif" width="600" alt="Denia from Wuthering Waves making a heart shape with her hands" /></a>
 </p>
 
 ---

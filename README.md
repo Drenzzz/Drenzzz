@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://klipy.com/gifs/denia-heart"><img src="https://static2.klipy.com/ii/9294a2e836d178ddc22430dd7765727e/2e/e2/oQiom0AjLv45.gif" width="600" alt="Denia from Wuthering Waves making a heart shape with her hands" /></a>
+  <a href="https://klipy.com/gifs/denia-heart"><img src="https://static2.klipy.com/ii/9294a2e836d178ddc22430dd7765727e/2e/e2/oQiom0AjLv45.gif" width="100%" alt="Denia from Wuthering Waves making a heart shape with her hands" /></a>
 </p>
 
 <p align="center">
@@ -11,10 +11,6 @@
   <a href="https://x.com/realDrenzzz"><img src="https://shieldcn.dev/badge/-realDrenzzz-000000.svg?size=sm&font=geist&logo=x" alt="X realDrenzzz" /></a>
   <a href="https://discord.com/users/570144129397555200"><img src="https://shieldcn.dev/badge/-realDrenzzz-5865f2.svg?size=sm&font=geist&logo=discord" alt="Discord realDrenzzz" /></a>
 </p>
-
-<br/>
-
-
 
 ---
 
@@ -83,7 +79,7 @@ I'm **Drenzzz**, a software engineering student at Politeknik Negeri Padang, bui
     <source media="(prefers-color-scheme: light)" srcset="./assets/readme/hero-light.svg" />
     <img src="./assets/readme/hero.svg" width="640" alt="Shell prompt drenzzz@Rozelith running whoami, output: Drenzzz, Fullstack and Systems Developer, building practical desktop tools, APIs, and web products that stay fast and honest." />
   </picture>-->
-  <a href="https://git-wrapped.com/2026/Drenzzz"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Drenzzz&theme=0" alt="@Drenzzz's GitHub Wrapped 2026" width="600" /></a>
+  <a href="https://git-wrapped.com/2026/Drenzzz"><img src="https://git-wrapped.com/api/github/wrapped-card?username=Drenzzz&theme=0" alt="@Drenzzz's GitHub Wrapped 2026" width="100%" /></a>
 </p>
 <!-- Made with [OSS Insight](https://ossinsight.io/) -->
 
